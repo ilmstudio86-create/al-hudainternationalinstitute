@@ -12,3 +12,9 @@
 - [x] Hero LCP image: eager, fetchpriority high, preload; defer non-visible carousel/rotator images.
 - [x] Defer AdSense and GA to the window `load` event via inline loader in __root.
 - [x] Verify production build + desktop/mobile rendering; measured after-state (same throttling): score 54, FCP 2.2s, LCP 5.2s, TBT 1110ms.
+
+# Technical SEO Foundation
+
+- [ ] Audit route metadata, canonicals, structured data, sitemap, robots, crawlability, headings, image alt text, and internal links.
+- [ ] Correct verified SEO gaps while preserving page design, copy, routing, and working functionality.
+- [ ] Verify all public routes, sitemap/robots responses, and the final build output.
