@@ -8,13 +8,14 @@ export const Route = createFileRoute("/blog/benefits-of-learning-quran-online")(
   head: () => ({
     meta: [
       { title: "Why Learn Quran Online? 10 Powerful Benefits for Kids & Adults - Al Huda" },
-      { name: "description", content: "Discover 10 powerful benefits of learning Quran online with Al Huda International Islamic Institute - one-to-one classes, certified male & female teachers, Tajweed, Hifz, and a free trial." },
+      { name: "description", content: "Explore 10 benefits of online Quran learning for children and adults, including one-to-one lessons, flexible schedules, qualified teachers, Tajweed and Hifz." },
       { name: "keywords", content: "Online Quran Academy, Learn Quran Online, Online Quran Classes, Quran Classes for Kids, Quran Classes for Adults, Quran with Tajweed, Online Islamic Institute, Hifz Quran Online, Noorani Qaida Online, Al Huda International Islamic Institute" },
-      { property: "og:title", content: "Why Learn Quran Online? 10 Powerful Benefits for Kids & Adults" },
-      { property: "og:description", content: "10 powerful benefits of learning Quran online with certified teachers at Al Huda International Islamic Institute." },
+      { property: "og:title", content: "10 Benefits of Learning Quran Online | Al Huda" },
+      { property: "og:description", content: "Explore 10 benefits of online Quran learning for children and adults, including one-to-one lessons, flexible schedules, qualified teachers, Tajweed and Hifz." },
       { property: "og:type", content: "article" },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/blog/benefits-of-learning-quran-online" },
-      { property: "og:image", content: "https://alhudaislamicinstitute.com/og-image.jpg" },
+      { property: "og:image", content: new URL(quranImg, "https://alhudaislamicinstitute.com").href },
+      { name: "twitter:image", content: new URL(quranImg, "https://alhudaislamicinstitute.com").href },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
@@ -34,7 +35,7 @@ export const Route = createFileRoute("/blog/benefits-of-learning-quran-online")(
             name: "Al Huda International Islamic Institute",
             logo: { "@type": "ImageObject", url: "https://alhudaislamicinstitute.com/logo-v2.png" },
           },
-          image: "https://alhudaislamicinstitute.com/og-image.jpg",
+          image: new URL(quranImg, "https://alhudaislamicinstitute.com").href,
           url: "https://alhudaislamicinstitute.com/blog/benefits-of-learning-quran-online",
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://alhudaislamicinstitute.com/blog/benefits-of-learning-quran-online" },
         }),

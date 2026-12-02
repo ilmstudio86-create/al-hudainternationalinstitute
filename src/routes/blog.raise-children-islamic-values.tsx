@@ -14,7 +14,8 @@ export const Route = createFileRoute("/blog/raise-children-islamic-values")({
       { property: "og:description", content: "Discover practical ways to raise children with strong Islamic values through faith, good character, family habits, and positive Islamic education." },
       { property: "og:type", content: "article" },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/blog/raise-children-islamic-values" },
-      { property: "og:image", content: "https://alhudaislamicinstitute.com/og-image.jpg" },
+      { property: "og:image", content: new URL(kidsImg, "https://alhudaislamicinstitute.com").href },
+      { name: "twitter:image", content: new URL(kidsImg, "https://alhudaislamicinstitute.com").href },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
@@ -34,7 +35,7 @@ export const Route = createFileRoute("/blog/raise-children-islamic-values")({
             name: "Al Huda International Islamic Institute",
             logo: { "@type": "ImageObject", url: "https://alhudaislamicinstitute.com/logo-v2.png" },
           },
-          image: "https://alhudaislamicinstitute.com/og-image.jpg",
+          image: new URL(kidsImg, "https://alhudaislamicinstitute.com").href,
           url: "https://alhudaislamicinstitute.com/blog/raise-children-islamic-values",
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://alhudaislamicinstitute.com/blog/raise-children-islamic-values" },
         }),

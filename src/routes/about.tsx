@@ -7,10 +7,12 @@ import { Target, Eye, Award, Heart, BookOpen, Globe2 } from "lucide-react";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Al Huda International Islamic Institute | Online Quran Academy Since 2013" },
-      { name: "description", content: "Al Huda International Islamic Institute has taught Quran online since 2013, with certified Hafiz, Qari and female scholars serving families in 30+ countries." },
+      { title: "About Al Huda Islamic Institute | Since 2013" },
+      { name: "description", content: "Al Huda has taught Quran online since 2013, with qualified Hafiz, Qari and female scholars serving Muslim families in more than 30 countries." },
       { property: "og:title", content: "About Al Huda International Islamic Institute" },
-      { property: "og:description", content: "Authentic Quran education rooted in tradition, delivered with modern technology." },
+      { property: "og:description", content: "Al Huda has taught Quran online since 2013, with qualified Hafiz, Qari and female scholars serving Muslim families in more than 30 countries." },
+      { property: "og:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
+      { name: "twitter:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/about" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

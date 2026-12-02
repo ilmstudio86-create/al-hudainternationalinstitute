@@ -8,12 +8,14 @@ export const Route = createFileRoute("/teachers")({
   head: () => ({
     meta: [
       { title: "Qualified Online Quran Teachers - Male & Female | Al Huda" },
-      { name: "description", content: "Meet 40+ certified male and female Quran teachers, including Mufti, Hafiz, Qari and Hafizah scholars fluent in English, Arabic and Urdu for one-to-one classes." },
+      { name: "description", content: "Meet 40+ certified male and female Quran teachers, including Mufti, Hafiz, Qari and Hafizah scholars fluent in English, Arabic and Urdu." },
       { property: "og:title", content: "Qualified Online Quran Teachers - Male & Female | Al Huda" },
-      { property: "og:description", content: "Qualified Mufti, Hafiz, Qari, Hafizah and Islamic scholars dedicated to your Quran journey." },
+      { property: "og:description", content: "Meet 40+ certified male and female Quran teachers, including Mufti, Hafiz, Qari and Hafizah scholars fluent in English, Arabic and Urdu." },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/teachers" },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
       { name: "twitter:card", content: "summary" },
+      { name: "twitter:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
     ],
     links: [{ rel: "canonical", href: "https://alhudaislamicinstitute.com/teachers" }],
     scripts: [{

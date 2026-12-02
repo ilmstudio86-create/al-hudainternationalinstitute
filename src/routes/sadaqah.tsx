@@ -4,17 +4,20 @@ import { Layout, PageHero } from "@/components/site/Layout";
 import { Heart, Gift, Plane, HandHeart, CheckCircle2, Building2, Sparkles, Utensils } from "lucide-react";
 import sadaqahImg from "@/assets/sadaqah.webp";
 
+const sadaqahShareImage = new URL(sadaqahImg, "https://alhudaislamicinstitute.com").href;
+
 export const Route = createFileRoute("/sadaqah")({
   head: () => ({
     meta: [
-      { title: "Sadaqah, Qurbani & Umrah Sponsorship - Al Huda International Islamic Institute" },
-      { name: "description", content: "Give Sadaqah and Sadaqah Jariyah, arrange Qurbani, sponsor an Umrah, feed hungry Muslim families or support masjid projects through Al Huda, safely and clearly." },
-      { property: "og:title", content: "Sadaqah, Qurbani & Umrah - Al Huda International Islamic Institute" },
-      { property: "og:description", content: "Send your Sadaqah, Qurbani or sponsor an Umrah with us - earn the best ajar, In sha Allah." },
-      { property: "og:image", content: "/src/assets/sadaqah.jpg" },
+      { title: "Sadaqah, Qurbani & Umrah | Al Huda" },
+      { name: "description", content: "Support sadaqah, qurbani, Umrah sponsorship, food assistance and masjid projects through Al Huda." },
+      { property: "og:title", content: "Sadaqah, Qurbani & Umrah | Al Huda" },
+      { property: "og:description", content: "Support sadaqah, qurbani, Umrah sponsorship, food assistance and masjid projects through Al Huda." },
+      { property: "og:image", content: sadaqahShareImage },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/sadaqah" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
+      { name: "twitter:image", content: sadaqahShareImage },
     ],
     links: [{ rel: "canonical", href: "https://alhudaislamicinstitute.com/sadaqah" }],
   }),

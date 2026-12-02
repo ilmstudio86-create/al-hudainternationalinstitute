@@ -13,14 +13,15 @@ import australiaClassesImg from "@/assets/online-quran-classes-australia.webp";
 export const Route = createFileRoute("/blog")({
   head: ({ matches }) => ({
     meta: [
-      { title: "Blog - Al Huda Islamic Institute | Online Quran Learning Articles" },
-      { name: "description", content: "Articles and practical guides on online Quran learning, Hifz and Tajweed tips, Islamic education for kids and raising a Muslim family with strong Deen values." },
+      { title: "Quran Learning Blog | Al Huda Institute" },
+      { name: "description", content: "Practical articles on online Quran learning, Hifz, Tajweed, and Islamic education for Muslim families." },
       { name: "keywords", content: "online quran academy, quran blog, islamic education blog, quran for kids, hifz tips, tajweed lessons" },
-      { property: "og:title", content: "Blog - Al Huda Islamic Institute" },
-      { property: "og:description", content: "Articles on online Quran learning, Hifz, Tajweed and Islamic education for Muslim families worldwide." },
+      { property: "og:title", content: "Quran Learning Blog | Al Huda Institute" },
+      { property: "og:description", content: "Practical articles on online Quran learning, Hifz, Tajweed, and Islamic education for Muslim families." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/blog" },
-      { property: "og:image", content: "https://alhudaislamicinstitute.com/og-image.jpg" },
+      { property: "og:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
+      { name: "twitter:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links:

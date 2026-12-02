@@ -6,12 +6,14 @@ export const Route = createFileRoute("/faq")({
   head: () => ({
     meta: [
       { title: "FAQ - Al Huda International Islamic Institute" },
-      { name: "description", content: "Answers about our online Quran classes: free trial, fees and payment methods, female teachers, class timings, software needed and supported countries worldwide." },
+      { name: "description", content: "Find answers about trial classes, fees, teachers, schedules, software, and online Quran learning for students worldwide." },
       { property: "og:title", content: "FAQ - Al Huda International Islamic Institute" },
-      { property: "og:description", content: "Everything you need to know about studying with Al Huda International Islamic Institute." },
+      { property: "og:description", content: "Find answers about trial classes, fees, teachers, schedules, software, and online Quran learning for students worldwide." },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/faq" },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
       { name: "twitter:card", content: "summary" },
+      { name: "twitter:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
     ],
     links: [{ rel: "canonical", href: "https://alhudaislamicinstitute.com/faq" }],
   }),

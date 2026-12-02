@@ -7,14 +7,15 @@ import kidsImg from "@/assets/kids-learning.webp";
 export const Route = createFileRoute("/blog/how-to-choose")({
   head: () => ({
     meta: [
-      { title: "How to Choose the Best Online Quran Academy for Your Child - Al Huda" },
-      { name: "description", content: "A practical parent's guide to choosing the best online Quran academy for your child - certified teachers, safe classes, Tajweed, Hifz, flexible timings and a free trial with Al Huda International Islamic Institute." },
+      { title: "Choose an Online Quran Academy for Your Child | Al Huda" },
+      { name: "description", content: "A parent's guide to comparing Quran teachers, child safety, Tajweed, Hifz, lesson schedules, and free trials before choosing an online academy." },
       { name: "keywords", content: "best online Quran academy, online Quran classes for kids, Quran teacher for children, Noorani Qaida online, Hifz online, Tajweed for kids, Islamic education online, Al Huda International Islamic Institute" },
-      { property: "og:title", content: "How to Choose the Best Online Quran Academy for Your Child" },
-      { property: "og:description", content: "A practical parent's guide to choosing the right online Quran academy - teachers, curriculum, safety, and free trial classes." },
+      { property: "og:title", content: "Choose an Online Quran Academy for Your Child | Al Huda" },
+      { property: "og:description", content: "A parent's guide to comparing Quran teachers, child safety, Tajweed, Hifz, lesson schedules, and free trials before choosing an online academy." },
       { property: "og:type", content: "article" },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/blog/how-to-choose" },
-      { property: "og:image", content: "https://alhudaislamicinstitute.com/og-image.jpg" },
+      { property: "og:image", content: new URL(kidsImg, "https://alhudaislamicinstitute.com").href },
+      { name: "twitter:image", content: new URL(kidsImg, "https://alhudaislamicinstitute.com").href },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
@@ -34,7 +35,7 @@ export const Route = createFileRoute("/blog/how-to-choose")({
             name: "Al Huda International Islamic Institute",
             logo: { "@type": "ImageObject", url: "https://alhudaislamicinstitute.com/logo-v2.png" },
           },
-          image: "https://alhudaislamicinstitute.com/og-image.jpg",
+          image: new URL(kidsImg, "https://alhudaislamicinstitute.com").href,
           url: "https://alhudaislamicinstitute.com/blog/how-to-choose",
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://alhudaislamicinstitute.com/blog/how-to-choose" },
         }),

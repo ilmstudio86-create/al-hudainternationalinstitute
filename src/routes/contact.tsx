@@ -11,13 +11,15 @@ import { CONTACT_WA_URL } from "@/lib/trial";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact & Free Trial - Al Huda International Islamic Institute" },
-      { name: "description", content: "Book your free 3-day trial Quran class or contact Al Huda International Islamic Institute by WhatsApp, email or phone. We reply within minutes, any time zone." },
-      { property: "og:title", content: "Contact Al Huda International Islamic Institute" },
-      { property: "og:description", content: "Book a free trial class today - taught by certified Hafiz & Qari." },
+      { title: "Contact Al Huda Institute | Free Trial" },
+      { name: "description", content: "Ask about Quran classes, fees and schedules, or book a free online trial with Al Huda by WhatsApp, email or phone." },
+      { property: "og:title", content: "Contact Al Huda Institute | Free Trial" },
+      { property: "og:description", content: "Ask about Quran classes, fees and schedules, or book a free online trial with Al Huda by WhatsApp, email or phone." },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/contact" },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
       { name: "twitter:card", content: "summary" },
+      { name: "twitter:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
     ],
     links: [{ rel: "canonical", href: "https://alhudaislamicinstitute.com/contact" }],
   }),

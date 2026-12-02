@@ -7,14 +7,15 @@ import quranImg from "@/assets/quran.webp";
 export const Route = createFileRoute("/blog/best-online-quran-academy")({
   head: () => ({
     meta: [
-      { title: "Best Online Quran Academy for Kids & Adult Muslim Families - Al Huda" },
-      { name: "description", content: "Discover why Al Huda International Islamic Institute is the best online Quran academy for kids and adult Muslim families - certified male & female teachers, Tajweed, Hifz, one-to-one classes and a free trial." },
+      { title: "Best Online Quran Academy for Families | Al Huda" },
+      { name: "description", content: "See what families should look for in an online Quran academy, including qualified teachers, one-to-one learning, flexible schedules, and a free trial." },
       { name: "keywords", content: "best online Quran academy, online Quran classes, Quran for kids, Quran for adults, Muslim family, Hifz online, Tajweed online, Al Huda International Islamic Institute" },
-      { property: "og:title", content: "Best Online Quran Academy for Kids & Adult Muslim Families" },
-      { property: "og:description", content: "Trusted online Quran academy for Muslim families worldwide - certified teachers, Tajweed, Hifz, and a free trial class." },
+      { property: "og:title", content: "Best Online Quran Academy for Families | Al Huda" },
+      { property: "og:description", content: "See what families should look for in an online Quran academy, including qualified teachers, one-to-one learning, flexible schedules, and a free trial." },
       { property: "og:type", content: "article" },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/blog/best-online-quran-academy" },
-      { property: "og:image", content: "https://alhudaislamicinstitute.com/og-image.jpg" },
+      { property: "og:image", content: new URL(quranImg, "https://alhudaislamicinstitute.com").href },
+      { name: "twitter:image", content: new URL(quranImg, "https://alhudaislamicinstitute.com").href },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
@@ -34,7 +35,7 @@ export const Route = createFileRoute("/blog/best-online-quran-academy")({
             name: "Al Huda International Islamic Institute",
             logo: { "@type": "ImageObject", url: "https://alhudaislamicinstitute.com/logo-v2.png" },
           },
-          image: "https://alhudaislamicinstitute.com/og-image.jpg",
+          image: new URL(quranImg, "https://alhudaislamicinstitute.com").href,
           url: "https://alhudaislamicinstitute.com/blog/best-online-quran-academy",
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://alhudaislamicinstitute.com/blog/best-online-quran-academy" },
         }),

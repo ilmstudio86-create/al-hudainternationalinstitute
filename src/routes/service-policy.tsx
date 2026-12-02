@@ -5,12 +5,14 @@ export const Route = createFileRoute("/service-policy")({
   head: () => ({
     meta: [
       { title: "Service Policy - Al Huda International Islamic Institute" },
-      { name: "description", content: "Description of the online educational services provided by Al Huda International Islamic Institute." },
+      { name: "description", content: "Details of Al Huda's online Quran and Islamic education services for children and adults, including Nazra, Tajweed, Hifz and Tafseer." },
       { property: "og:title", content: "Service Policy - Al Huda International Islamic Institute" },
-      { property: "og:description", content: "Description of the online educational services provided by Al Huda International Islamic Institute." },
+      { property: "og:description", content: "Details of Al Huda's online Quran and Islamic education services for children and adults, including Nazra, Tajweed, Hifz and Tafseer." },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/service-policy" },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
       { name: "twitter:card", content: "summary" },
+      { name: "twitter:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
     ],
     links: [{ rel: "canonical", href: "https://alhudaislamicinstitute.com/service-policy" }],
   }),

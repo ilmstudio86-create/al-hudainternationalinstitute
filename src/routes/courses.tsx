@@ -7,12 +7,14 @@ export const Route = createFileRoute("/courses")({
   head: () => ({
     meta: [
       { title: "Online Quran Courses for Kids & Adults | Al Huda Institute" },
-      { name: "description", content: "Explore our online Quran courses: Nazra, Hifz, Tajweed and Qirat, Tafseer, Arabic language, Islamic Studies and a dedicated Kids Quran Program for ages 4-12." },
+      { name: "description", content: "Explore Nazra, Hifz, Tajweed, Tafseer, Arabic and Islamic Studies courses for children and adults at Al Huda." },
       { property: "og:title", content: "Online Quran Courses for Kids & Adults | Al Huda Institute" },
-      { property: "og:description", content: "Structured curricula for every age and level. Book a free trial today." },
+      { property: "og:description", content: "Explore Nazra, Hifz, Tajweed, Tafseer, Arabic and Islamic Studies courses for children and adults at Al Huda." },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/courses" },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
       { name: "twitter:card", content: "summary" },
+      { name: "twitter:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
     ],
     links: [{ rel: "canonical", href: "https://alhudaislamicinstitute.com/courses" }],
     scripts: [{

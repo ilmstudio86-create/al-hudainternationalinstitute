@@ -8,13 +8,15 @@ import { Breadcrumbs, SeoSection, SeoH2, SeoH3, SeoP, SeoList, breadcrumbSchema 
 export const Route = createFileRoute("/pricing")({
   head: () => ({
     meta: [
-      { title: "Online Quran Classes Fees & Pricing Plans | Al Huda Institute" },
-      { name: "description", content: "Affordable monthly plans for one-to-one online Quran classes, 2, 3 or 5 days a week, with sibling discounts and a free 3-day trial. No credit card required." },
-      { property: "og:title", content: "Online Quran Classes Fees & Pricing Plans | Al Huda Institute" },
-      { property: "og:description", content: "Transparent country-wise monthly pricing for one-on-one Quran classes." },
+      { title: "Online Quran Class Fees & Plans | Al Huda" },
+      { name: "description", content: "Compare monthly plans for one-to-one online Quran classes, with 2, 3 or 5 lessons weekly and a free 3-day trial." },
+      { property: "og:title", content: "Online Quran Class Fees & Plans | Al Huda" },
+      { property: "og:description", content: "Compare monthly plans for one-to-one online Quran classes, with 2, 3 or 5 lessons weekly and a free 3-day trial." },
       { property: "og:url", content: "https://alhudaislamicinstitute.com/pricing" },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
       { name: "twitter:card", content: "summary" },
+      { name: "twitter:image", content: "https://alhudaislamicinstitute.com/logo-v2.png" },
     ],
     links: [{ rel: "canonical", href: "https://alhudaislamicinstitute.com/pricing" }],
     scripts: [{

@@ -6,8 +6,8 @@ import ukClassesImg from "@/assets/online-quran-classes-uk.webp";
 import { TRIAL_WA_URL } from "@/lib/trial";
 
 const pageUrl = "https://alhudaislamicinstitute.com/blog/online-quran-classes-uk";
-const title = "Online Quran Classes for Kids in the UK | Al Huda International Islamic Institute";
-const description = "Live one-to-one online Quran classes for kids across the UK. Qualified male and female teachers, flexible timings, and a free trial class. Book with Al Huda.";
+const title = "Online Quran Classes for Kids in the UK | Al Huda";
+const description = "Live one-to-one Quran classes for children across the UK, with qualified teachers, flexible schedules, and a free trial class.";
 
 const faqs = [
   {
@@ -38,7 +38,9 @@ export const Route = createFileRoute("/blog/online-quran-classes-uk")({
       { property: "og:description", content: description },
       { property: "og:type", content: "article" },
       { property: "og:url", content: pageUrl },
+      { property: "og:image", content: new URL(ukClassesImg, "https://alhudaislamicinstitute.com").href },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: new URL(ukClassesImg, "https://alhudaislamicinstitute.com").href },
     ],
     links: [{ rel: "canonical", href: pageUrl }],
     scripts: [
@@ -59,6 +61,7 @@ export const Route = createFileRoute("/blog/online-quran-classes-uk")({
                 name: "Al Huda International Islamic Institute",
                 logo: { "@type": "ImageObject", url: "https://alhudaislamicinstitute.com/logo-v2.png" },
               },
+              image: new URL(ukClassesImg, "https://alhudaislamicinstitute.com").href,
               url: pageUrl,
               mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
             },
