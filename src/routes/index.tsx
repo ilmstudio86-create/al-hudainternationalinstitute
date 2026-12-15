@@ -75,7 +75,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Online Quran Classes for Kids & Adults | Al Huda" },
-      { name: "description", content: "Online Quran classes for kids and adults worldwide. Learn Nazra, Hifz, Tajweed, Tafseer and Arabic with certified Hafiz and Qari teachers. Free 3-day trial." },
+      { name: "description", content: "Online Quran classes for kids and adults worldwide. Learn Nazra, Hifz, Tajweed, Tafseer and Arabic with qualified teachers. Free 3-day trial." },
       { name: "keywords", content: "online quran classes, quran classes for kids, learn quran online, hifz online, tajweed classes, quran academy, islamic studies online, female quran teacher, al huda islamic institute" },
       { property: "og:title", content: "Online Quran Classes for Kids & Adults | Al Huda" },
       { property: "og:description", content: "Online Quran classes for kids and adults worldwide. Learn Nazra, Hifz, Tajweed, Tafseer and Arabic with qualified teachers. Free 3-day trial." },

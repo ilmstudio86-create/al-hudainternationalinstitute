@@ -7,8 +7,8 @@ import quranImg from "@/assets/quran.webp";
 export const Route = createFileRoute("/blog/benefits-of-learning-quran-online")({
   head: () => ({
     meta: [
-      { title: "Why Learn Quran Online? 10 Powerful Benefits for Kids & Adults - Al Huda" },
-      { name: "description", content: "Explore 10 benefits of online Quran learning for children and adults, including one-to-one lessons, flexible schedules, qualified teachers, Tajweed and Hifz." },
+      { title: "10 Benefits of Learning Quran Online | Al Huda" },
+      { name: "description", content: "10 benefits of online Quran learning for children and adults, including one-to-one lessons, flexible schedules, qualified teachers, Tajweed and Hifz." },
       { name: "keywords", content: "Online Quran Academy, Learn Quran Online, Online Quran Classes, Quran Classes for Kids, Quran Classes for Adults, Quran with Tajweed, Online Islamic Institute, Hifz Quran Online, Noorani Qaida Online, Al Huda International Islamic Institute" },
       { property: "og:title", content: "10 Benefits of Learning Quran Online | Al Huda" },
       { property: "og:description", content: "Explore 10 benefits of online Quran learning for children and adults, including one-to-one lessons, flexible schedules, qualified teachers, Tajweed and Hifz." },
