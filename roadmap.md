@@ -15,6 +15,6 @@
 
 # Technical SEO Foundation
 
-- [ ] Audit route metadata, canonicals, structured data, sitemap, robots, crawlability, headings, image alt text, and internal links.
-- [ ] Correct verified SEO gaps while preserving page design, copy, routing, and working functionality.
-- [ ] Verify all public routes, sitemap/robots responses, and the final build output.
+- [x] Audit route metadata, canonicals, structured data, sitemap, robots, crawlability, headings, image alt text, and internal links.
+- [x] Correct verified SEO gaps while preserving page design, copy, routing, and working functionality.
+- [x] Verify all public routes, sitemap/robots responses, and the final build output.
